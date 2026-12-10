@@ -29,7 +29,7 @@ This repository automates the end-to-end setup of a full-featured Linux workstat
 * **📦 Curated Software Suite**:
   * **Browsers**: Chromium, Firefox ESR, system web tools.
   * **IDEs & Editors**: IntelliJ IDEA Ultimate, Textadept, WezTerm.
-  * **Communication & Utilities**: Telegram Desktop, Discord, Zoom, Filen Desktop, ExpressVPN, KTorrent, Okular, Strawberry, Haruna.
+  * **Communication & Utilities**: Telegram Desktop, Discord, Zoom, Teams for Linux, Filen Desktop, ExpressVPN, KTorrent, Okular, Strawberry, Haruna.
   * **Printing & Scanning**: CUPS (`cups`, `cups-browsed`), Avahi mDNS (`avahi-daemon`, `libnss-mdns`), KDE Print Manager (`print-manager`), Brother laser driver (`printer-driver-brlaser`), SANE AirScan (`sane-utils`, `sane-airscan`), and Skanpage (`skanpage`) for Wi-Fi printing and scanning.
 
 ---
@@ -44,7 +44,7 @@ This repository automates the end-to-end setup of a full-featured Linux workstat
 ├── README.md                              # Repository documentation
 ├── run_before_00-install-bitwarden-cli.sh # Ensures Bitwarden CLI (bw) is installed
 ├── run_before_01-decrypt-key.sh.tmpl      # Fetches Age private key from Bitwarden
-├── run_onchange_00-add-repositories.sh    # Configures APT repos (XanMod, WezTerm, Docker, non-free)
+├── run_onchange_00-add-repositories.sh    # Configures APT repos (XanMod, WezTerm, Docker, Teams for Linux, non-free)
 ├── run_onchange_10-install-xanmod.sh.tmpl # Installs XanMod kernel & Nvidia drivers (if present)
 ├── run_onchange_20-install-common-packages.sh      # Installs common CLI tools, KDE Plasma & themes
 ├── run_onchange_30-install-laptop-packages.sh.tmpl # Configures laptop power & audio (if laptop)
@@ -165,7 +165,7 @@ flowchart TD
 | **IDEs & Editors** | IntelliJ IDEA, Textadept | Clean desktop integration, `/opt` installations, custom keybindings |
 | **Browsers** | Chromium, Firefox ESR | Debian repository packages |
 | **Containers** | Docker Engine | `docker-ce`, `docker-compose-plugin`, auto group configuration |
-| **Productivity / Media** | Discord, Telegram, Zoom, Filen, Strawberry, Haruna | Official `.deb` packages, Linux tarballs, & Debian APT (`strawberry`, `haruna`) |
+| **Productivity / Media** | Discord, Telegram, Zoom, Teams for Linux, Filen, Strawberry, Haruna | Official `.deb` packages, APT repos, Linux tarballs, & Debian APT (`strawberry`, `haruna`) |
 | **Printing & Scanning** | CUPS, Avahi, SANE, Skanpage | Wi-Fi IPP/AirPrint & eSCL/AirScan (`cups`, `cups-browsed`, `avahi-daemon`, `libnss-mdns`, `print-manager`, `printer-driver-brlaser`, `sane-utils`, `sane-airscan`, `skanpage`) |
 | **VPN & Security** | ExpressVPN, Bitwarden, Age | CLI vault access & encrypted SSH keys |
 

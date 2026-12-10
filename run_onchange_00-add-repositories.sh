@@ -52,6 +52,11 @@ add_repo "docker" \
     "https://download.docker.com/linux/debian/gpg" \
     "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/docker.gpg] https://download.docker.com/linux/debian $(lsb_release -sc) stable"
 
+# 6. Teams for Linux
+add_repo "teams-for-linux" \
+    "https://repo.teamsforlinux.de/teams-for-linux.asc" \
+    "deb [arch=$(dpkg --print-architecture) signed-by=/etc/apt/keyrings/teams-for-linux.gpg] https://repo.teamsforlinux.de/debian/ stable main"
+
 # 6. Remove legacy/distro-provided docker packages
 LEGACY_PACKAGES=(
     docker.io
