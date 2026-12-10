@@ -54,6 +54,7 @@ APPS=(
     xdg-desktop-portal-gtk
     chromium
     firefox-esr
+    teams-for-linux
     ktorrent
     okular
     strawberry
